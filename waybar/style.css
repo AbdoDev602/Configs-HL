@@ -1,0 +1,126 @@
+/* --- Catppuccin Mocha Professional Palette --- */
+@define-color bg        #1e1e2e;
+@define-color crust     #11111b;
+@define-color mauve     #cba6f7;
+@define-color blue      #89b4fa;
+@define-color green     #a6e3a1;
+@define-color yellow    #f9e2af;
+@define-color red       #f38ba8;
+@define-color flamingo  #f2cdcd;
+@define-color text      #cdd6f4;
+
+* {
+    border: none;
+    border-radius: 0;
+    font-family: "JetBrains Mono Nerd Font", "Ubuntu Nerd Font", "sans-serif";
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* شريط شفاف بالكامل خلف الكبسولات العايمة */
+window#waybar {
+    background: transparent;
+}
+
+/* زرار قائمة أرتش على الشمال */
+#custom-launch {
+    background: @bg;
+    color: @blue;
+    border: 2px solid @blue;
+    border-radius: 16px;
+    padding: 0px 12px;
+    margin: 0px 4px;
+    font-size: 16px;
+}
+
+/* كبسولة النقط (Workspaces) الفخمة */
+#workspaces {
+    background: @bg;
+    border: 2px solid @mauve;
+    border-radius: 16px;
+    padding: 0px 8px;
+    margin: 0px 4px;
+}
+
+#workspaces button {
+    padding: 0px 6px;
+    color: rgba(203, 166, 247, 0.4); /* نقط مطفية للخلفية */
+    font-size: 12px;
+    transition: all 0.2s ease;
+}
+
+#workspaces button.active {
+    color: @mauve; /* النقطة النشطة تنور وتكبر */
+    font-size: 15px;
+}
+
+#workspaces button:hover {
+    color: @flamingo;
+}
+
+/* اسم النافذة المفتوحة */
+#window {
+    background: rgba(30, 30, 46, 0.6);
+    color: @text;
+    border-radius: 16px;
+    padding: 0px 14px;
+    margin: 0px 4px;
+}
+
+/* كبسولة الساعة اللي في النص */
+#clock {
+    background: @bg;
+    color: @text;
+    border: 2px solid @flamingo;
+    border-radius: 16px;
+    padding: 0px 22px;
+}
+
+/* كبسولات النظام والأجهزة على اليمين */
+#cpu, #memory, #disk, #language, #pulseaudio, #tray {
+    background: @bg;
+    padding: 0px 14px;
+    margin: 0px 4px;
+    border-radius: 16px;
+}
+
+#cpu {
+    color: @yellow;
+    border: 2px solid @yellow;
+}
+
+#memory {
+    color: @mauve;
+    border: 2px solid @mauve;
+}
+
+#disk {
+    color: @flamingo;
+    border: 2px solid @flamingo;
+}
+
+#language {
+    color: @blue;
+    border: 2px solid @blue;
+}
+
+#pulseaudio {
+    color: @green;
+    border: 2px solid @green;
+}
+
+#pulseaudio.muted {
+    color: @red;
+    border: 2px solid @red;
+}
+
+#tray {
+    border: 2px solid @text;
+}
+
+#custom-sep {
+    color: rgba(203, 166, 247, 0.2);
+    margin: 0px 4px;
+}
+
+
